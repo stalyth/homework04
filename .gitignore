@@ -4,3 +4,8 @@ node_modules
 !.env.example
 *.key
 .DS_Store
+
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
